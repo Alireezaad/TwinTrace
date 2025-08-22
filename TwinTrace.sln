@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiOne", "ApiOne\ApiOne.csproj", "{9B641B3C-0C3A-4240-8C80-1163F9BB19C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiTwo", "ApiTwo\ApiTwo.csproj", "{5DA1255B-1A6C-4785-89F9-39EA1434999F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B641B3C-0C3A-4240-8C80-1163F9BB19C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B641B3C-0C3A-4240-8C80-1163F9BB19C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B641B3C-0C3A-4240-8C80-1163F9BB19C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B641B3C-0C3A-4240-8C80-1163F9BB19C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DA1255B-1A6C-4785-89F9-39EA1434999F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DA1255B-1A6C-4785-89F9-39EA1434999F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DA1255B-1A6C-4785-89F9-39EA1434999F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DA1255B-1A6C-4785-89F9-39EA1434999F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2ACF10FE-FF96-412B-8D15-F66946B019E1}
+	EndGlobalSection
+EndGlobal
